@@ -1,0 +1,120 @@
+2026-07-01 19:51:23 | INFO     | ai_video_system | Loading RAG Query Embedder: all-MiniLM-L6-v2
+2026-07-01 19:52:17 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 19:52:40 | INFO     | ai_video_system | Loading RAG Query Embedder: all-MiniLM-L6-v2
+2026-07-01 19:53:01 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 19:53:01 | INFO     | ai_video_system | Starting up AI Video Understanding System...
+2026-07-01 19:53:01 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\uploads
+2026-07-01 19:53:01 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\audio
+2026-07-01 19:53:01 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\frames
+2026-07-01 19:53:01 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\metadata
+2026-07-01 19:53:01 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\thumbnails
+2026-07-01 19:58:48 | INFO     | ai_video_system | Shutting down AI Video Understanding System...
+2026-07-01 19:59:15 | INFO     | ai_video_system | Loading RAG Query Embedder: all-MiniLM-L6-v2
+2026-07-01 19:59:28 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 19:59:28 | INFO     | ai_video_system | Starting up AI Video Understanding System...
+2026-07-01 19:59:28 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\uploads
+2026-07-01 19:59:28 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\audio
+2026-07-01 19:59:28 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\frames
+2026-07-01 19:59:28 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\metadata
+2026-07-01 19:59:28 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\thumbnails
+2026-07-01 20:07:15 | INFO     | ai_video_system | Shutting down AI Video Understanding System...
+2026-07-01 20:07:56 | INFO     | ai_video_system | Loading RAG Query Embedder: all-MiniLM-L6-v2
+2026-07-01 20:08:10 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 20:08:10 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 20:08:10 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 20:08:10 | INFO     | ai_video_system | Starting up AI Video Understanding System...
+2026-07-01 20:08:10 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\uploads
+2026-07-01 20:08:10 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\audio
+2026-07-01 20:08:10 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\frames
+2026-07-01 20:08:10 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\metadata
+2026-07-01 20:08:10 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\thumbnails
+2026-07-01 20:18:16 | INFO     | ai_video_system | Shutting down AI Video Understanding System...
+2026-07-01 20:18:56 | INFO     | ai_video_system | Loading RAG Query Embedder: all-MiniLM-L6-v2
+2026-07-01 20:19:05 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 20:19:05 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 20:19:05 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 20:19:06 | INFO     | ai_video_system | Starting up AI Video Understanding System...
+2026-07-01 20:19:06 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\uploads
+2026-07-01 20:19:06 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\audio
+2026-07-01 20:19:06 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\frames
+2026-07-01 20:19:06 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\metadata
+2026-07-01 20:19:06 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\thumbnails
+2026-07-01 20:21:34 | INFO     | ai_video_system | Shutting down AI Video Understanding System...
+2026-07-01 20:22:08 | INFO     | ai_video_system | Loading RAG Query Embedder: all-MiniLM-L6-v2
+2026-07-01 20:22:18 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 20:22:18 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 20:22:18 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 20:31:03 | INFO     | ai_video_system | Loading RAG Query Embedder: all-MiniLM-L6-v2
+2026-07-01 20:31:15 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 20:31:15 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 20:31:15 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 20:31:38 | INFO     | ai_video_system | Loading RAG Query Embedder: all-MiniLM-L6-v2
+2026-07-01 20:31:50 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 20:31:50 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 20:31:50 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 20:31:50 | INFO     | ai_video_system | Starting up AI Video Understanding System...
+2026-07-01 20:31:50 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\uploads
+2026-07-01 20:31:50 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\audio
+2026-07-01 20:31:50 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\frames
+2026-07-01 20:31:50 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\metadata
+2026-07-01 20:31:50 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\thumbnails
+2026-07-01 20:46:36 | DEBUG    | ai_video_system | Health check endpoint called
+2026-07-01 20:47:05 | DEBUG    | ai_video_system | Health check endpoint called
+2026-07-01 20:51:14 | DEBUG    | ai_video_system | Health check endpoint called
+2026-07-01 20:56:42 | DEBUG    | ai_video_system | Health check endpoint called
+2026-07-01 20:56:59 | DEBUG    | ai_video_system | Health check endpoint called
+2026-07-01 21:00:21 | WARNING  | ai_video_system | Profile not found for default_user, creating default.
+2026-07-01 21:00:21 | INFO     | ai_video_system | Profile created for learner: default_user
+2026-07-01 21:00:21 | INFO     | ai_video_system | Estimating knowledge state for default_user
+2026-07-01 21:00:21 | DEBUG    | ai_video_system | Mastery scores: {}
+2026-07-01 21:00:21 | INFO     | ai_video_system | Weak topics for default_user: []
+2026-07-01 21:00:21 | INFO     | ai_video_system | Computing analytics for default_user
+2026-07-01 21:00:21 | DEBUG    | ai_video_system | Analytics computed: {'overall_mastery': 0.0, 'quiz_accuracy': 0.0, 'lectures_completed': 0, 'topics_mastered': [], 'topics_struggling': []}
+2026-07-01 21:00:51 | INFO     | ai_video_system | Estimating knowledge state for default_user
+2026-07-01 21:00:51 | DEBUG    | ai_video_system | Mastery scores: {}
+2026-07-01 21:00:51 | INFO     | ai_video_system | Weak topics for default_user: []
+2026-07-01 21:00:51 | INFO     | ai_video_system | Computing analytics for default_user
+2026-07-01 21:00:51 | DEBUG    | ai_video_system | Analytics computed: {'overall_mastery': 0.0, 'quiz_accuracy': 0.0, 'lectures_completed': 0, 'topics_mastered': [], 'topics_struggling': []}
+2026-07-01 21:01:16 | INFO     | ai_video_system | Estimating knowledge state for default_user
+2026-07-01 21:01:16 | DEBUG    | ai_video_system | Mastery scores: {}
+2026-07-01 21:01:16 | INFO     | ai_video_system | Weak topics for default_user: []
+2026-07-01 21:01:16 | INFO     | ai_video_system | Computing analytics for default_user
+2026-07-01 21:01:16 | DEBUG    | ai_video_system | Analytics computed: {'overall_mastery': 0.0, 'quiz_accuracy': 0.0, 'lectures_completed': 0, 'topics_mastered': [], 'topics_struggling': []}
+2026-07-01 21:01:21 | INFO     | ai_video_system | Estimating knowledge state for default_user
+2026-07-01 21:01:21 | DEBUG    | ai_video_system | Mastery scores: {}
+2026-07-01 21:01:21 | INFO     | ai_video_system | Weak topics for default_user: []
+2026-07-01 21:01:21 | INFO     | ai_video_system | Computing analytics for default_user
+2026-07-01 21:01:21 | DEBUG    | ai_video_system | Analytics computed: {'overall_mastery': 0.0, 'quiz_accuracy': 0.0, 'lectures_completed': 0, 'topics_mastered': [], 'topics_struggling': []}
+2026-07-01 21:03:30 | INFO     | ai_video_system | Estimating knowledge state for default_user
+2026-07-01 21:03:30 | DEBUG    | ai_video_system | Mastery scores: {}
+2026-07-01 21:03:30 | INFO     | ai_video_system | Weak topics for default_user: []
+2026-07-01 21:03:30 | INFO     | ai_video_system | Computing analytics for default_user
+2026-07-01 21:03:30 | DEBUG    | ai_video_system | Analytics computed: {'overall_mastery': 0.0, 'quiz_accuracy': 0.0, 'lectures_completed': 0, 'topics_mastered': [], 'topics_struggling': []}
+2026-07-01 21:05:21 | INFO     | ai_video_system | Estimating knowledge state for default_user
+2026-07-01 21:05:21 | DEBUG    | ai_video_system | Mastery scores: {}
+2026-07-01 21:05:21 | INFO     | ai_video_system | Weak topics for default_user: []
+2026-07-01 21:05:21 | INFO     | ai_video_system | Computing analytics for default_user
+2026-07-01 21:05:21 | DEBUG    | ai_video_system | Analytics computed: {'overall_mastery': 0.0, 'quiz_accuracy': 0.0, 'lectures_completed': 0, 'topics_mastered': [], 'topics_struggling': []}
+2026-07-01 21:27:47 | INFO     | ai_video_system | Loading RAG Query Embedder: all-MiniLM-L6-v2
+2026-07-01 21:27:57 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 21:27:57 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 21:27:57 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 21:30:05 | INFO     | ai_video_system | Loading RAG Query Embedder: all-MiniLM-L6-v2
+2026-07-01 21:30:14 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 21:30:14 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 21:30:14 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 21:30:31 | INFO     | ai_video_system | Loading RAG Query Embedder: all-MiniLM-L6-v2
+2026-07-01 21:30:41 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 21:30:41 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 21:30:41 | INFO     | ai_video_system | Initialized LLM Provider Layer: openai
+2026-07-01 21:30:41 | INFO     | ai_video_system | Starting up AI Video Understanding System...
+2026-07-01 21:30:41 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\uploads
+2026-07-01 21:30:41 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\audio
+2026-07-01 21:30:41 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\frames
+2026-07-01 21:30:41 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\metadata
+2026-07-01 21:30:41 | DEBUG    | ai_video_system | Ensured directory exists: C:\Users\AYUSHI GOHEL\OneDrive\Desktop\Research Project -4\storage\processed\thumbnails
+2026-07-01 21:31:01 | INFO     | ai_video_system | Estimating knowledge state for default_user
+2026-07-01 21:31:01 | DEBUG    | ai_video_system | Mastery scores: {}
+2026-07-01 21:31:01 | INFO     | ai_video_system | Weak topics for default_user: []
+2026-07-01 21:31:01 | INFO     | ai_video_system | Computing analytics for default_user
+2026-07-01 21:31:01 | DEBUG    | ai_video_system | Analytics computed: {'overall_mastery': 0.0, 'quiz_accuracy': 0.0, 'lectures_completed': 0, 'topics_mastered': [], 'topics_struggling': []}

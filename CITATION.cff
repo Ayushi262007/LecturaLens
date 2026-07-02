@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+authors:
+  - family-names: "Gohel"
+    given-names: "Ayushi"
+title: "AI Video Understanding System: Multimodal RAG and Adaptive Learning Framework"
+version: 1.0.0
+date-released: 2026-07-01
+url: "https://github.com/ayushi-gohel/AI-Video-Understanding-System"
+repository-code: "https://github.com/ayushi-gohel/AI-Video-Understanding-System"
+keywords:
+  - Multimodal AI
+  - Knowledge Graphs
+  - Retrieval-Augmented Generation
+  - Educational Technology
+  - MLOps

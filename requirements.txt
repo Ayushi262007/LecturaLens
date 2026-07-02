@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic-settings
+python-dotenv
+python-multipart
+opencv-python
+ffmpeg-python
+librosa
+spacy
+sentence-transformers
+networkx
